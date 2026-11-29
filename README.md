@@ -1,4 +1,4 @@
-# Fruit Catching — Multiplayer Prototype
+# Fruit Catching — Multiplayer Prototype — PRO-C40
 
 A p5.play fruit-catching exercise with player registration, basket sprites, fruit artwork and score tracking. Firebase Realtime Database synchronizes game and player state.
 
